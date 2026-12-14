@@ -5,7 +5,7 @@ Evaluar el comportamiento de los clientes de ConnectaTel (datos hasta 2024) para
 
 ## Datasets utilizados
 1. plans.csv: planes actuales (precio, minutos, GB y mensajes incluidos).
-2. users_latam.csv: clientes (edad, ciudad, fecha de registro, plan, churn).
+2. users.csv: clientes (edad, ciudad, fecha de registro, plan, churn).
 3. usage.csv: uso real (llamadas y mensajes).
 
 ## Etapas del análisis
