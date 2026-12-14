@@ -17,7 +17,7 @@ Evaluar el comportamiento de los clientes de ConnectaTel (datos hasta 2024) para
 6.Segmentación por edad y nivel de uso.
 7. Insight ejecutivo y recomendaciones.
 
-##Cómo ejecutar el notebook
+## Cómo ejecutar el notebook
 Haz clic en el siguiente botón:
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Wyswe47KADmpz5bj7C_f_U7hYF-gkT1P?usp=sharing)
